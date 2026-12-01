@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Masuk | IPS Bersama Kak Boim</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  </head>
+  <body>
+    <header class="top">
+      <a class="logo" href="index.html"
+        ><span>IB</span> IPS Bersama <b>Kak Boim</b></a
+      ><a class="btn ghost" href="index.html">← Beranda</a>
+    </header>
+    <main class="authpage">
+      <section class="authbox">
+        <div class="eyebrow">SELAMAT DATANG KEMBALI</div>
+        <h1>Masuk akun</h1>
+        <p class="muted">
+          Gunakan ID siswa dan password yang dibuat saat pendaftaran.
+        </p>
+        <form id="loginForm">
+          <label
+            >ID siswa<input
+              id="studentId"
+              required
+              autocomplete="username"
+              placeholder="Masukkan ID siswa" /></label
+          ><label
+            >Password<input
+              id="password"
+              type="password"
+              required
+              autocomplete="current-password"
+              placeholder="Masukkan password" /></label
+          ><button class="btn primary full" type="submit">
+            Masuk ke akun →
+          </button>
+          <div class="message" id="message" aria-live="polite"></div>
+        </form>
+        <p class="switch">
+          Belum punya akun? <a href="daftar.html">Daftar siswa</a>
+        </p>
+      </section>
+    </main>
+    <script src="config.js"></script>
+    <script src="common.js"></script>
+    <script src="auth.js"></script>
+  </body>
+</html>

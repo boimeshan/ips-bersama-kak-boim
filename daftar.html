@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Daftar Siswa | IPS Bersama Kak Boim</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  </head>
+  <body>
+    <header class="top">
+      <a class="logo" href="index.html"
+        ><span>IB</span> IPS Bersama <b>Kak Boim</b></a
+      ><a class="btn ghost" href="index.html">← Beranda</a>
+    </header>
+    <main class="authpage">
+      <section class="authbox">
+        <div class="eyebrow">AKUN SISWA BARU</div>
+        <h1>Daftar akun</h1>
+        <p class="muted">
+          Isi identitas dengan benar. Buat ID dan password sendiri untuk masuk
+          kembali.
+        </p>
+        <form id="registerForm">
+          <label
+            >Nama lengkap<input
+              id="name"
+              required
+              maxlength="100"
+              placeholder="Contoh: Ahmad Rizky Pratama"
+          /></label>
+          <div class="two">
+            <label
+              >Kelas / Rombel<input
+                id="class"
+                required
+                placeholder="Contoh: VIII A" /></label
+            ><label
+              >Semester<select id="semester" required>
+                <option value="">Pilih semester</option>
+                <option>Semester 1</option>
+                <option>Semester 2</option>
+                <option>Semester 3</option>
+                <option>Semester 4</option>
+                <option>Semester 5</option>
+                <option>Semester 6</option>
+              </select></label
+            >
+          </div>
+          <label
+            >ID siswa (buat sendiri)<input
+              id="studentId"
+              required
+              minlength="4"
+              maxlength="24"
+              pattern="[A-Za-z0-9_-]+"
+              placeholder="Contoh: ahmad08"
+            /><small
+              >Gunakan huruf dan angka tanpa spasi. ID dipakai untuk
+              login.</small
+            ></label
+          ><label
+            >Password (buat sendiri)<input
+              id="password"
+              type="password"
+              required
+              minlength="8"
+              placeholder="Minimal 8 karakter"
+            /><small>Jangan gunakan password yang mudah ditebak.</small></label
+          ><label
+            >Ulangi password<input
+              id="confirm"
+              type="password"
+              required
+              minlength="8"
+              placeholder="Ketik ulang password" /></label
+          ><button class="btn primary full" type="submit">
+            Buat akun siswa →
+          </button>
+          <div class="message" id="message" aria-live="polite"></div>
+        </form>
+        <p class="switch">
+          Sudah punya akun? <a href="login.html">Masuk di sini</a>
+        </p>
+        <p class="tiny">
+          Data digunakan untuk administrasi pembelajaran dan pencatatan hasil
+          ujian oleh guru.
+        </p>
+      </section>
+    </main>
+    <script src="config.js"></script>
+    <script src="common.js"></script>
+    <script src="auth.js"></script>
+  </body>
+</html>
